@@ -1,3 +1,12 @@
+# UIII Act9 continua Procesamiento de imágenes con OpenCV y Python
+> **😎Alumno:** Alonso López García NC = 0087   
+> **🎓 Asignatura:** Soluciona problemas con Vision Artificial  
+> **📚 Nivel:** Tercer semestre de preparatoria  
+> **🤖 Especialidad:** Inteligencia Artificial  
+> **📈 Dificultad:** Cero a principiante  
+> **🐍 Lenguaje:** Python  
+> **🛠️ Herramientas:** OpenCV de Python
+
 # Resultados del procesamiento de imágenes
 
 ## 00. Imagen original
